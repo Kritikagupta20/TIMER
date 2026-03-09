@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEON VOID — Countdown Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Zero message overlay -->
+    <div class="zero-message" id="zero-message">
+      <div class="zero-title">⚠ TIME'S UP</div>
+      <div class="zero-sub">// COUNTDOWN SEQUENCE COMPLETE //</div>
+      <button class="zero-dismiss" id="btn-dismiss">[ RESET TIMER ]</button>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+      <p class="label">// SYSTEM CLOCK v1.0 //</p>
+      <h1>Countdown Timer</h1>
+    </div>
+
+    <!-- Timer -->
+    <div class="timer-wrapper">
+      <div class="time-block">
+        <div class="digit-box">
+          <span class="digit" id="minutes">60</span>
+        </div>
+        <span class="unit-label">Min</span>
+      </div>
+
+      <span class="colon" id="colon">:</span>
+
+      <div class="time-block">
+        <div class="digit-box">
+          <span class="digit" id="seconds">00</span>
+        </div>
+        <span class="unit-label">Sec</span>
+      </div>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="progress-wrap">
+      <div class="progress-bar" id="progress" style="width:100%"></div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button class="btn btn-start" id="btn-start">▶ Start</button>
+      <button class="btn btn-pause" id="btn-pause" disabled>⏸ Pause</button>
+      <button class="btn btn-reset" id="btn-reset">↺ Reset</button>
+    </div>
+
+    <!-- Status -->
+    <p class="status" id="status-text">STATUS: <span>READY</span></p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
